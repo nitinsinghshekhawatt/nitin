@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitin Singh Shekhawat | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#000428,#004e92,#0f2027,#2c5364,#000000);
+background-size:500% 500%;
+animation:bg 15s ease infinite;
+}
+
+/* Animated Background */
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Floating Circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,.08);
+animation:float linear infinite;
+filter:blur(2px);
+}
+
+.circle:nth-child(1){
+width:220px;
+height:220px;
+left:5%;
+animation-duration:15s;
+}
+
+.circle:nth-child(2){
+width:120px;
+height:120px;
+left:25%;
+animation-duration:10s;
+}
+
+.circle:nth-child(3){
+width:180px;
+height:180px;
+left:55%;
+animation-duration:18s;
+}
+
+.circle:nth-child(4){
+width:90px;
+height:90px;
+left:80%;
+animation-duration:12s;
+}
+
+.circle:nth-child(5){
+width:260px;
+height:260px;
+left:90%;
+animation-duration:22s;
+}
+
+@keyframes float{
+
+from{
+transform:translateY(110vh) rotate(0deg);
+}
+
+to{
+transform:translateY(-120vh) rotate(360deg);
+}
+
+}
+
+/* Main Card */
+
+.hero{
+
+width:900px;
+padding:60px;
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:
+0 0 30px rgba(0,255,255,.3),
+0 0 80px rgba(0,255,255,.15);
+
+animation:show 1.5s;
+
+position:relative;
+
+z-index:10;
+
+}
+
+@keyframes show{
+
+from{
+
+opacity:0;
+transform:translateY(40px) scale(.9);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+/* Heading */
+
+.hero h1{
+
+font-size:70px;
+
+color:#00ffff;
+
+text-shadow:
+
+0 0 15px cyan,
+
+0 0 40px cyan;
+
+margin-bottom:10px;
+
+}
+
+/* Typing */
+
+.typing{
+
+display:inline-block;
+
+overflow:hidden;
+
+white-space:nowrap;
+
+border-right:4px solid cyan;
+
+font-size:32px;
+
+color:white;
+
+width:0;
+
+animation:
+
+typing 5s steps(40,end) forwards,
+
+blink .7s infinite;
+
+}
+
+@keyframes typing{
+
+from{width:0;}
+
+to{width:100%;}
+
+}
+
+@keyframes blink{
+
+50%{
+
+border-color:transparent;
+
+}
+
+}
+
+/* Description */
+
+.hero p{
+
+margin-top:35px;
+
+font-size:20px;
+
+line-height:1.8;
+
+color:#ddd;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+margin-top:40px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+margin:10px;
+
+text-decoration:none;
+
+font-size:18px;
+
+font-weight:bold;
+
+border-radius:40px;
+
+transition:.4s;
+
+}
+
+.primary{
+
+background:#00ffff;
+
+color:black;
+
+}
+
+.primary:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+.secondary{
+
+border:2px solid cyan;
+
+color:white;
+
+}
+
+.secondary:hover{
+
+background:cyan;
+
+color:black;
+
+}
+
+/* Skills */
+
+.skills{
+
+margin-top:35px;
+
+}
+
+.skills span{
+
+display:inline-block;
+
+margin:8px;
+
+padding:10px 20px;
+
+border-radius:30px;
+
+border:1px solid cyan;
+
+color:cyan;
+
+transition:.3s;
+
+}
+
+.skills span:hover{
+
+background:cyan;
+
+color:black;
+
+transform:scale(1.1);
+
+}
+
+footer{
+
+margin-top:35px;
+
+color:#aaa;
+
+font-size:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="hero">
+
+<h1>Nitin Singh Shekhawat</h1>
+
+<div class="typing">
+
+Future Cloud Engineer • Web Developer • Programmer
+
+</div>
+
+<p>
+
+Welcome to my digital portfolio.
+
+I enjoy building modern websites, solving programming problems,
+
+learning cloud technologies, and creating innovative software projects.
+
+Every day is an opportunity to learn, improve, and build something meaningful.
+
+</p>
+
+<div class="skills">
+
+<span>HTML</span>
+
+<span>CSS</span>
+
+<span>JavaScript</span>
+
+<span>Java</span>
+
+<span>Python</span>
+
+<span>C</span>
+
+<span>Cloud Computing</span>
+
+<span>Cyber Security</span>
+
+</div>
+
+<div class="buttons">
+
+<a href="#" class="btn primary">Explore Portfolio</a>
+
+<a href="#" class="btn secondary">Contact Me</a>
+
+</div>
+
+<footer>
+
+© 2026 | Designed by Nitin Singh Shekhawat
+
+</footer>
+
+</div>
+
+</body>
+</html>
